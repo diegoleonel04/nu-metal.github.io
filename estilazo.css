@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: 'Metal Mania', cursive;
+    background: url('fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: rgba(161, 3, 3, 0.925);
+    text-align: center;
+}
+
+header {
+    font-size: 2em;
+    padding: 20px;
+    background: #0d0d0d;
+    color: rgb(215, 9, 9);    
+}
+
+.graffiti-text {
+    font-size: 2em;
+    margin: 20px 0;
+    color: rgba(241, 239, 239, 0.919);
+    text-shadow: 2px 2px 4px #f50707;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.card { 
+    background: #f00909;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 200px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: scale(2);
+    box-shadow: 0 0 10px rgb(253, 6, 6);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px;
+    font-size: 10em;
+}
+
+/* 🔗 Enlaces dentro de los títulos */
+.card h3 a {
+    color: #e00303;
+    text-decoration: none;
+}
+
+.card h3 a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: rgb(244, 12, 0);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

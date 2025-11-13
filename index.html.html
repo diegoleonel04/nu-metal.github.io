@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" sizes="32x32" href="rock_hand.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis rolas fav de nu metal</title>
+
+    <!-- Tipografía tipo gótica / grafiti -->
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+
+    <!-- Enlace al CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Esta es mi página</header>
+    <div class="graffiti-text">Mi top 10 canciones de Nu metal</div>
+
+    <div class="container">
+        <!-- Tarjeta 1 -->
+        <div class="card" onclick="openSong('https://youtu.be/KvknOXGPzCQ?si=NTYz76V1eLlz3Z14')">
+            <img src="imagenes.jpg" alt="Deftones - Be Quiet and Drive(far away)">
+        <div> <h3><a href="./deftones.html">Deftones - Be Quiet and Drive (Far Away)</a></h3></div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="card" onclick="openSong('https://youtu.be/LpC0SKU6O00?si=oNfxQzD34T1LQSnN')">
+            <img src="meteora.jpg" alt="Linking Park - Figure.09">
+              <h3><a href="linkinpark.html">Linkin Park - Figure.09</a></h3>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="card" onclick="openSong('https://youtu.be/O_IIAYZL1R4?si=8HCUadhjf0rq0Fa9')">
+            <img src="white pony.jpg" alt="Deftones - Digital bath">
+               <h3><a href="deftones.html">Deftones - Digital Bath</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/Dn8vzTsnPps?si=s_pB__Dr4rPB2wIX')">
+            <img src="limp bizkit.jpg" alt="Limp Bizkit - My Way">
+                   <h3><a href="limpbizkit.html">Limp Bizkit - My Way</a></h3>
+        </div>
+        
+        <div class="card" onclick="openSong('https://youtu.be/vjVkXlxsO8Q?si=xJC8SenKJ93gO8QR')">
+            <img src="hybrid theory.jpg" alt="Linking Park - Papercut">
+              <h3><a href="linkinpark.html">Linkin Park - Papercut</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/ZPUZwriSX4M?si=Sk181niVXqVGBShl')">
+            <img src="slipknot.jpg" alt="Slipkont - Split It Out">
+              <h3><a href="slipknot.html">Slipknot - Spit It Out</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/AFVNrox01SM?si=WCu3zvVgmUxN6vCZ')">
+            <img src="imagenes.jpg" alt="Deftones - Around The Fur">
+                <h3><a href="deftones.html">Deftones - Around The Fur</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/gpyRI1j9t6c?si=zb4CdOx2JTdoXEIF')">
+            <img src="chevelle.jpg" alt="Chevelle - Send The Pain Below">
+              <h3><a href="chevelle.html">Chevelle - Send The Pain Below</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/Bsi1TYQobew?si=8O6k5It-xptwMwHf')">
+            <img src="darkest hour.jpg" alt="Darkest Hour - Demon(s)">
+                <h3><a href="darkesthour.html">Darkest Hour - Demon(s)</a></h3>
+        </div>
+
+        <div class="card" onclick="openSong('https://youtu.be/fT1YJC-wXn8?si=Ev0znrIOqCchaaa5')">
+            <img src="beyond the life you know.jpg" alt="Darkest Hour - Beyond The Life You Know">
+                       <h3><a href="darkesthour.html">Darkest Hour - Beyond The Life You Know</a></h3>
+        </div>
+    </div>
+
+    <!-- Audio de fondo -->
+    <audio id="bgMusic" loop>
+        <source src="Deftones - My Own Summer (Official Music Video) [HD Remaster].mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Script -->
+    <script src="nu.js"></script>
+</body>
+</html>
